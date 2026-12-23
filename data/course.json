@@ -1,0 +1,535 @@
+{
+ "version": 3,
+ "updated": "2026-12-23T09:15:37Z",
+ "note": "由教師模式自動維護（請勿手動改檔名）。visible=false 的教材學生看不到。",
+ "announcements": [
+  {
+   "id": "n-welcome",
+   "title": "歡迎來到課程網站",
+   "body": "本學期在第 1、4、13、17 週加入 AI Agent 實作，詳見「AI Agent」專區。教材會依進度陸續開放，請定期回到「教材中心」查看。",
+   "date": "2026-12-23T09:15:37Z",
+   "visible": true
+  }
+ ],
+ "sections": [
+  {
+   "id": "general",
+   "title": "📌 課程通用資料",
+   "short": "通用資料",
+   "cls": "kick",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-syllabus",
+     "key": "syllabus",
+     "type": "file",
+     "title": "授課大綱（詳細進度版）",
+     "desc": "含單元、工具、評量與 AI Agent 融入說明。",
+     "path": "downloads/syllabus.docx",
+     "fileName": "授課大綱_詳細進度版.docx",
+     "size": 24024,
+     "visible": true,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-syllabus2",
+     "key": "syllabus2",
+     "type": "file",
+     "title": "授課大綱（學校格式）",
+     "desc": "依學校範本格式，2 頁。",
+     "path": "downloads/syllabus-school.docx",
+     "fileName": "授課大綱_學校格式.docx",
+     "size": 14217,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-rule",
+     "key": "rule",
+     "type": "file",
+     "title": "教學規範",
+     "desc": "能力指標、SDGs、課程地圖與教學活動（依教學規範格式）。",
+     "path": "downloads/teaching-rules.docx",
+     "fileName": "教學規範.docx",
+     "size": 28216,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-pack",
+     "key": "pack",
+     "type": "file",
+     "title": "完整範本包（學生用 zip）",
+     "desc": "全部週作業範本與期中期末報告範本（不含教師示範教材）。",
+     "path": "downloads/course-template-pack.zip",
+     "fileName": "課程文件包_學生用.zip",
+     "size": 319525,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w01",
+   "title": "第1週・2/15（一）　課程介紹、AI素養與提示詞基礎",
+   "short": "第1週 2/15",
+   "cls": "kick",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w01",
+     "key": "w01",
+     "type": "file",
+     "title": "第1週作業範本：課程介紹、AI素養與提示詞基礎",
+     "desc": "請另存為「第01週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W01_template.docx",
+     "fileName": "第01週_課程介紹AI素養與提示詞基礎.docx",
+     "size": 16304,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-att1",
+     "key": "att1",
+     "type": "file",
+     "title": "第1週附件：AI靈感發想與微品牌設計指引",
+     "desc": "表 A–D 操作說明、5 個提示詞模板、五項評分標準與常見錯誤（學生版）。",
+     "path": "downloads/weekly/W01_attachment.docx",
+     "fileName": "第01週_附件_AI靈感發想與微品牌設計指引.docx",
+     "size": 15039,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w02",
+   "title": "第2週・2/22（一）　行銷概論與市場觀察",
+   "short": "第2週 2/22",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w02",
+     "key": "w02",
+     "type": "file",
+     "title": "第2週作業範本：行銷概論與市場觀察",
+     "desc": "請另存為「第02週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W02_template.docx",
+     "fileName": "第02週_行銷概論與市場觀察.docx",
+     "size": 13218,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w03",
+   "title": "第3週・3/1（一）　放假",
+   "short": "第3週 放假",
+   "cls": "off",
+   "holiday": true,
+   "visible": true,
+   "materials": []
+  },
+  {
+   "id": "w04",
+   "title": "第4週・3/8（一）　顧客洞察與STP",
+   "short": "第4週 3/8",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w04",
+     "key": "w04",
+     "type": "file",
+     "title": "第4週作業範本：顧客洞察與STP",
+     "desc": "請另存為「第04週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W04_template.docx",
+     "fileName": "第04週_顧客洞察與STP.docx",
+     "size": 14208,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-a5",
+     "key": "a5",
+     "type": "file",
+     "title": "Persona Agent 提示詞與示範問卷",
+     "desc": "把 Persona 卡轉成 Agent 角色，回答 5 題問卷（虛構示範）。",
+     "path": "downloads/agent/5_PersonaAgent提示詞.md",
+     "fileName": "5_PersonaAgent提示詞.md",
+     "size": 1256,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "s4",
+     "key": "s4",
+     "type": "file",
+     "title": "第4週 學生 Agent 演練單",
+     "desc": "教師示範 Agent 後，用自己的微型品牌依步驟演練，並依「對應表」填回本週範本。",
+     "path": "downloads/agent-sheets/S4_sheet.docx",
+     "fileName": "第04週_Persona_Agent演練單.docx",
+     "size": 14855,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w05",
+   "title": "第5週・3/15（一）　價值主張與品牌視覺",
+   "short": "第5週 3/15",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w05",
+     "key": "w05",
+     "type": "file",
+     "title": "第5週作業範本：價值主張與品牌視覺",
+     "desc": "請另存為「第05週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W05_template.docx",
+     "fileName": "第05週_價值主張與品牌視覺.docx",
+     "size": 13605,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "title": "第6週・3/22（一）　數位行銷內容與社群經營",
+   "short": "第6週 3/22",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w06",
+     "key": "w06",
+     "type": "file",
+     "title": "第6週作業範本：數位行銷內容與社群經營",
+     "desc": "請另存為「第06週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W06_template.docx",
+     "fileName": "第06週_數位行銷內容與社群經營.docx",
+     "size": 13314,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "title": "第7週・3/29（一）　行銷組合與行銷計畫",
+   "short": "第7週 3/29",
+   "cls": "mkt",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w07",
+     "key": "w07",
+     "type": "file",
+     "title": "第7週作業範本：行銷組合與行銷計畫",
+     "desc": "請另存為「第07週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W07_template.docx",
+     "fileName": "第07週_行銷組合與行銷計畫.docx",
+     "size": 13505,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "title": "第8週・4/5（一）　放假",
+   "short": "第8週 放假",
+   "cls": "off",
+   "holiday": true,
+   "visible": true,
+   "materials": []
+  },
+  {
+   "id": "w09",
+   "title": "第9週・4/12（一）　期中報告彙整與繳交",
+   "short": "第9週 4/12",
+   "cls": "exam",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-midterm",
+     "key": "midterm",
+     "type": "file",
+     "title": "期中報告範本（第1–7週彙整）",
+     "desc": "期中報告_學號_姓名.docx",
+     "path": "downloads/reports/midterm_template.docx",
+     "fileName": "期中報告範本_第1-7週彙整.docx",
+     "size": 17126,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "title": "第10週・4/19（一）　從行銷到流通：通路概論",
+   "short": "第10週 4/19",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w10",
+     "key": "w10",
+     "type": "file",
+     "title": "第10週作業範本：從行銷到流通：通路概論",
+     "desc": "請另存為「第10週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W10_template.docx",
+     "fileName": "第10週_從行銷到流通通路概論.docx",
+     "size": 13294,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "title": "第11週・4/26（一）　零售與電商通路實作",
+   "short": "第11週 4/26",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w11",
+     "key": "w11",
+     "type": "file",
+     "title": "第11週作業範本：零售與電商通路實作",
+     "desc": "請另存為「第11週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W11_template.docx",
+     "fileName": "第11週_零售與電商通路實作.docx",
+     "size": 13236,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "title": "第12週・5/3（一）　通路價格與利潤結構",
+   "short": "第12週 5/3",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w12",
+     "key": "w12",
+     "type": "file",
+     "title": "第12週作業範本：通路價格與利潤結構",
+     "desc": "請另存為「第12週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W12_template.docx",
+     "fileName": "第12週_通路價格與利潤結構.docx",
+     "size": 13194,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "title": "第13週・5/10（一）　通路經營與顧客關係",
+   "short": "第13週 5/10",
+   "cls": "dist",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w13",
+     "key": "w13",
+     "type": "file",
+     "title": "第13週作業範本：通路經營與顧客關係",
+     "desc": "請另存為「第13週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W13_template.docx",
+     "fileName": "第13週_通路經營與顧客關係.docx",
+     "size": 14473,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-a1",
+     "key": "a1",
+     "type": "file",
+     "title": "客服 Agent 系統提示詞（示範）",
+     "desc": "示範品牌「山嵐一泡」（虛構）：角色、任務範圍、護欄、語氣。",
+     "path": "downloads/agent/1_客服Agent_系統提示詞.md",
+     "fileName": "1_客服Agent_系統提示詞.md",
+     "size": 1557,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-a2",
+     "key": "a2",
+     "type": "file",
+     "title": "商品 FAQ 知識庫（示範）",
+     "desc": "客服 Agent 的知識庫範例（虛構資料）。",
+     "path": "downloads/agent/2_商品FAQ知識庫.md",
+     "fileName": "2_商品FAQ知識庫.md",
+     "size": 1568,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-a3",
+     "key": "a3",
+     "type": "file",
+     "title": "模擬訂單表（示範 CSV）",
+     "desc": "客服 Agent 可查詢的虛構訂單資料。",
+     "path": "downloads/agent/3_模擬訂單表.csv",
+     "fileName": "3_模擬訂單表.csv",
+     "size": 818,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "s13",
+     "key": "s13",
+     "type": "file",
+     "title": "第13週 學生 Agent 演練單",
+     "desc": "教師示範 Agent 後，用自己的微型品牌依步驟演練，並依「對應表」填回本週範本。",
+     "path": "downloads/agent-sheets/S13_sheet.docx",
+     "fileName": "第13週_客服Agent演練單.docx",
+     "size": 17432,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "title": "第14週・5/17（一）　從流通到物流：物流概論",
+   "short": "第14週 5/17",
+   "cls": "log",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w14",
+     "key": "w14",
+     "type": "file",
+     "title": "第14週作業範本：從流通到物流：物流概論",
+     "desc": "請另存為「第14週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W14_template.docx",
+     "fileName": "第14週_從流通到物流物流概論.docx",
+     "size": 13099,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "title": "第15週・5/24（一）　訂單履行、倉儲與配送",
+   "short": "第15週 5/24",
+   "cls": "log",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w15",
+     "key": "w15",
+     "type": "file",
+     "title": "第15週作業範本：訂單履行、倉儲與配送",
+     "desc": "請另存為「第15週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W15_template.docx",
+     "fileName": "第15週_訂單履行倉儲與配送.docx",
+     "size": 13423,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w16",
+   "title": "第16週・5/31（一）　物流成本、永續與逆物流",
+   "short": "第16週 5/31",
+   "cls": "log",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w16",
+     "key": "w16",
+     "type": "file",
+     "title": "第16週作業範本：物流成本、永續與逆物流",
+     "desc": "請另存為「第16週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W16_template.docx",
+     "fileName": "第16週_物流成本永續與逆物流.docx",
+     "size": 13557,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w17",
+   "title": "第17週・6/7（一）　專案整合：全鏈檢視與期末報告彙整",
+   "short": "第17週 6/7",
+   "cls": "exam",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-w17",
+     "key": "w17",
+     "type": "file",
+     "title": "第17週作業範本：專案整合：全鏈檢視與期末報告彙整",
+     "desc": "請另存為「第17週_學號_姓名.docx」，於課堂內完成並上傳。",
+     "path": "downloads/weekly/W17_template.docx",
+     "fileName": "第17週_專案整合全鏈檢視與期末報告彙整.docx",
+     "size": 15453,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "m-a6",
+     "key": "a6",
+     "type": "file",
+     "title": "一致性檢核 Agent 提示詞（示範）",
+     "desc": "找出行銷、流通、物流之間的矛盾；Agent 意見僅供參考。",
+     "path": "downloads/agent/6_一致性檢核Agent提示詞.md",
+     "fileName": "6_一致性檢核Agent提示詞.md",
+     "size": 1331,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    },
+    {
+     "id": "s17",
+     "key": "s17",
+     "type": "file",
+     "title": "第17週 學生 Agent 演練單",
+     "desc": "教師示範 Agent 後，用自己的微型品牌依步驟演練，並依「對應表」填回本週範本。",
+     "path": "downloads/agent-sheets/S17_sheet.docx",
+     "fileName": "第17週_一致性檢核Agent演練單.docx",
+     "size": 15251,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  },
+  {
+   "id": "w18",
+   "title": "第18週・6/14（一）　期末報告定稿與學習回顧",
+   "short": "第18週 6/14",
+   "cls": "exam",
+   "visible": true,
+   "materials": [
+    {
+     "id": "m-final",
+     "key": "final",
+     "type": "file",
+     "title": "期末報告範本（第1–17週彙整）",
+     "desc": "期末報告_學號_姓名.docx",
+     "path": "downloads/reports/final_template.docx",
+     "fileName": "期末報告範本_第1-17週彙整.docx",
+     "size": 20132,
+     "visible": false,
+     "created": "2026-12-23T09:15:37Z"
+    }
+   ]
+  }
+ ]
+}
